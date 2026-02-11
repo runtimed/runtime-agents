@@ -1,4 +1,4 @@
-# Runt
+# Runtime Agents
 
 Runtime agents for connecting to
 [Anode notebooks](https://github.com/runtimed/anode) with real-time
